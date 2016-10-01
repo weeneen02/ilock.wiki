@@ -4,15 +4,15 @@ Welcome to the ilock wiki!
 1. 0xC4BE84DE3D5E   == Central
 2. 0xC4BE84DE3D1C   == Peripheral
 3. 0xC4BE84E3A7E1   == Peripheral
-
+  
 #Beetle 끼리 pairing 하는 방법.  Beetle uses BLE.
 * AT Command를 쓴다. 자세한 것은 코드 참조.
-
---------------Central----------------Peripheral----------------------
+  
+--------------Central----------------Peripheral----------------------  
 1. AT+BIND=xxxxxxxxxxxxxxxx|  
 2. AT+RESTART -------------|  
 3. When restarting....-----| input values : It will be shown.  
-
+  
 가장 중요한 것은 Restart!  
 
 #Pull Request 하는법.
