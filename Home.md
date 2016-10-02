@@ -1,4 +1,10 @@
-Welcome to the ilock wiki!
+Welcome to the ilock wiki!  
+
+# TID task IDs and explanations.  
+> feature-001 : Beetle coding. (beetle to beetle)
+> feature-002 : Beetle coding. (beetle to raspberry)
+> feature-003 : Beetle coding. (beetle to Android)
+
 
 # 중요사실!  
 1. 블루노비틀은 peripheral이 데이터 주는것만 가능하다.. --논의중..  
