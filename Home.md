@@ -28,6 +28,19 @@ Welcome to the ilock wiki!
 9. git commit -m "~~~" //파일 수정한것에 메세지를 남기자.  
 10. git push // 자기 아이디와 비밀번호 치면 된다.   
 그 후에는 해당 주인이 보낸사람의 pull req를 받게 되므로 github.com에서 무엇을 고쳤는지 상세히 적어두도록하자.  
+  
+  
+# Local에서 작업할때 리모트 연결하는 방법.  
+이 방법은 왜 필요한가!? 그 이유는 간단하다.  
+Remote 하면 현재 git에 연결되어있는 Active Branch에 연결이 가능해 즉, push할때 바로 그 쪽으로 연결이 된다는 것.  
+하지만 이렇게 안하고 그냥 작업하면 local 내에서만 branch가 생성되고 결국엔 원래있던 master로 머지되고 push하겠지..  
+하지만 우리는 branch를 특징별로 여러개 할 꺼니까. 다음을 알아둬야해.  
+
+  1. git branch -r  
+이 명령어는 현재 이 repo에 리모트로 브런치되어있는 것을 모두 보여줘.  
+  2. git checkout -b "만들고자하는 local branch" "위에 결과에 연결하고싶은 리모트"  
+이는 현재 만들어진 Active상태의 리모트를 local과 연결해주는 명령어.  
+
 
 
 
