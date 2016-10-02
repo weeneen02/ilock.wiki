@@ -41,6 +41,10 @@ Remote 하면 현재 git에 연결되어있는 Active Branch에 연결이 가능
   2. git checkout -b "만들고자하는 local branch" "위에 결과에 연결하고싶은 리모트"  
 이는 현재 만들어진 Active상태의 리모트를 local과 연결해주는 명령어.  
 
+자, 이제 해당 local에서 작업을 하고 add, commit, 그리고 push 하면되. 다음은 여러개 commit을 최소화 하는  
+머지 커밋에 대해서 써볼꺼야.  
+
+
 
 
 
