@@ -2,6 +2,7 @@ Welcome to the ilock wiki!
 
 # 중요사실!  
 1. 블루노비틀은 peripheral이 데이터 주는것만 가능하다.. --논의중..  
+2. Branch naming 하는 법도 중요하다 다음 링크를 참조. https://gist.github.com/digitaljhelms/4287848  
 
 
 #블루노 비틀의 3가지 MAC 주소
