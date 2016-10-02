@@ -1,5 +1,9 @@
 Welcome to the ilock wiki!
 
+# 중요사실!  
+1. 블루노비틀은 peripheral이 데이터 주는것만 가능하다.. --논의중..  
+
+
 #블루노 비틀의 3가지 MAC 주소
 1. 0xC4BE84DE3D5E   == Central
 2. 0xC4BE84DE3D1C   == Peripheral
