@@ -46,5 +46,11 @@ Remote 하면 현재 git에 연결되어있는 Active Branch에 연결이 가능
 
 
 
+# 브랜치란 무엇인가?  
+여기 링크하나 있으니 찾아가보세요  
+왜 이걸 올리게 된 이유는, 마스터에서 develop 브랜치를 생성하고 난 뒤, 파일을 추가하면 마스터에서도 똑같이 추가가 되는거야..  
+그래서 왜 같이 추가가되나 생각해보았더니 여기서 좀 이해가 되네..  
+항상 add commit!  
+https://git-scm.com/book/ko/v2/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%B8%8C%EB%9E%9C%EC%B9%98%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80  
 
 
