@@ -1,9 +1,9 @@
 Welcome to the ilock wiki!  
 
 # TID task IDs and explanations.  
-> feature-001 : Beetle coding. (beetle to beetle)
-> feature-002 : Beetle coding. (beetle to raspberry)
-> feature-003 : Beetle coding. (beetle to Android)
+> feature-001 : Beetle coding. (beetle to beetle)  
+> feature-002 : Beetle coding. (beetle to raspberry)  
+> feature-003 : Beetle coding. (beetle to Android)  
 
 
 # 중요사실!  
